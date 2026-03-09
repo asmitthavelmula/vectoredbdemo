@@ -1,0 +1,6 @@
+chromadb
+flask
+pandas
+numpy
+sentence-transformers
+matplotlib
